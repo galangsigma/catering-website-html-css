@@ -1,0 +1,595 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body style */
+body {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.6;
+  color: #fff;
+  background-color: #191919; 
+}
+
+/* Header style */
+header {
+  position: sticky;
+  top: 0;
+  background: #111111;  
+  color: #b2b8ba;  
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000; 
+}
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav ul li a {
+  color: #b2b8ba;  
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #fff;  
+}
+
+.menu-icon img {
+  width: 50px;
+  height: 50px;
+}
+
+
+
+/* Hero section styles */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  height: 100vh;
+  background-image: url('ASSET/loginbg1.jpg'); 
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  text-align: center;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); 
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 4em;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.5em;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background: #ff9900; 
+  color: #fff;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s, color 0.3s;
+}
+
+.btn:hover {
+  background: #cc7a00;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+      font-size: 2.5em;
+  }
+
+  .hero p {
+      font-size: 1.2em;
+  }
+
+  .btn {
+      padding: 10px 20px;
+  }
+}
+
+/* Product header styles */
+.products {
+  padding: 50px 20px;
+  background: #f9f9f9;
+  color: #333;
+}
+
+.product-header {
+  text-align: center;
+  margin-bottom: 50px;
+  padding: 50px 20px;
+  background: #191919;
+  color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.product-header h2 {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.product-header p {
+  font-size: 1.2em;
+  color: #fff;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.product-item {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  position: relative;
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.product-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  
+}
+
+.product-item h3 {
+  font-size: 1.5em;
+  margin: 20px;
+}
+
+.product-item p {
+  font-size: 1em;
+  color: #333;
+  margin: 0 20px 20px;
+}
+
+.product-item .price {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #333;
+  color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.product-item:hover {
+  background-color: #D9D9D9;
+  color: #1C1C1C;
+  transform: scale(1.05);
+}
+/* Responsive styles */
+@media (max-width: 768px) {
+  header {
+      flex-direction: column;
+  }
+
+  nav ul {
+      flex-direction: column;
+      align-items: center;
+  }
+
+  .hero {
+      flex-direction: column;
+      text-align: center;
+  }
+
+  .hero-content {
+      max-width: 100%;
+  }
+
+  .hero h1 {
+      font-size: 2em;
+  }
+
+  .hero p {
+      font-size: 1em;
+  }
+
+  .products {
+      grid-template-columns: 1fr;
+  }
+}
+
+/* Testimonials Section */
+.testimonials {
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.testimonials h2 {
+   text-align: center;
+  margin-bottom: 50px;
+  padding: 50px 20px;
+  background: #191919;
+  color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #fff;
+}
+
+.testimonial {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  margin: 30px auto;
+  max-width: 800px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+.testimonial img {
+  border-radius: 10%;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.testimonial-content {
+  flex-grow: 1;
+}
+
+.testimonial-content h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.testimonial-content .designation {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.testimonial-content .stars {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+.testimonial-content .stars img {
+  width: 20px;
+}
+
+.testimonial-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #666;
+}
+
+.testimonial:hover {
+  background-color: #D9D9D9;
+  color: #1C1C1C;
+  transform: scale(1.05);
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+  .testimonials {
+    padding: 30px 10px;
+  }
+  
+  .testimonial {
+    padding: 20px;
+    margin: 15px auto;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .testimonials h2 {
+    font-size: 28px;
+  }
+  
+  .testimonial-content h3 {
+    font-size: 22px;
+  }
+  
+  .testimonial-content p {
+    font-size: 14px;
+  }
+}
+
+/* About Us Section */
+.about-us {
+  background: url('ASSET/aboutusbg.jpg') no-repeat center center/cover;
+  color: #fff;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.about-us .about-header {
+  margin-bottom: 50px;
+}
+
+.about-us h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+.about-us p {
+  font-size: 1.2em;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.story {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px; 
+  background: rgba(255, 255, 255, 0.9); 
+  color: #333; 
+  text-align: left;
+  border-radius: 10px; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+.story img {
+  width: 100%;
+  max-width: 350px; 
+  margin-right: 30px; 
+  border-radius: 10px; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+.story-content {
+  max-width: 700px; 
+}
+
+.story-content h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #222; 
+}
+
+.story-content p {
+  font-size: 1.1em; 
+  margin-bottom: 20px;
+  line-height: 1.6; 
+  color: #444; 
+}
+
+.story-content blockquote {
+  font-style: italic;
+  color: #666;
+  border-left: 4px solid #ccc; 
+  padding-left: 20px;
+  margin-left: 0;
+}
+
+
+.awards {
+  background: #191919;
+  color: #fff;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.awards h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.awards p {
+  font-size: 1.2em;
+  max-width: 600px;
+  margin: 0 auto 50px auto;
+}
+
+.awards-stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.stat {
+  margin: 20px;
+  text-align: center;
+}
+
+.stat span {
+  display: block;
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.stat p {
+  font-size: 1em;
+}
+.social-media {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 20px;
+}
+
+.social-media a img {
+  width: 50px; 
+  height: 50px; 
+  transition: transform 0.3s ease;
+}
+
+.social-media a:hover img {
+  transform: scale(1.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about {
+      padding: 30px 10px;
+  }
+  
+  .about h2 {
+      font-size: 28px;
+  }
+  
+  .about p {
+      font-size: 16px;
+  }
+}
+/* Login container styles */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: url('ASSET/homebg1.jpg') no-repeat center center;
+  background-size: cover;
+  position: relative;
+}
+
+.login-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6); 
+}
+
+.login-form {
+  background: rgba(68, 68, 68, 0.9); 
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  color: #fff;
+  position: relative;
+  z-index: 1;
+  max-width: 400px;
+  width: 100%;
+}
+
+.login-form h2 {
+  margin-bottom: 20px;
+  color: #f0f0f0;
+  font-size: 24px;
+}
+
+.login-form label {
+  display: block;
+  margin: 15px 0 5px;
+  color: #ccc;
+  font-weight: bold;
+  text-align: left;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  margin-top: 20px;
+  background: #bab6b2;
+  color: #191919;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.3s, color 0.3s;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #191919;
+}
+
+.social-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* Footer style */
+footer {
+  text-align: center;
+  padding: 10px 0;
+  background: #191919;
+  color: #b2b8ba;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .login-container {
+    padding: 20px;
+  }
+
+  .login-form {
+    width: 100%;
+    max-width: 100%;
+    padding: 30px;
+  }
+}
